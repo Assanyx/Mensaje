@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Algo que quiero decirte...</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="wrapper">
+    <section class="card">
+      <p class="eyebrow">UN PEQUEÑO MENSAJE PARA TI</p>
+      <h1 class="title">Algo que quiero decirte...</h1>
+      <p class="subtitle">Hay cosas que a veces es más bonito expresar desde el corazón.</p>
+
+      <div class="heart-divider" aria-hidden="true">♡</div>
+
+      <!-- Vista 1: Sobre cerrado -->
+      <div id="closedView" class="closed-view">
+        <button type="button" id="envelopeBtn" class="envelope" aria-label="Abrir el sobre">
+          <span class="envelope-heart" aria-hidden="true">♡</span>
+          <span class="envelope-title">Para ti ♡</span>
+          <span class="envelope-sub">Con mucho cariño</span>
+        </button>
+        <p class="hint">♡ Toca el sobre para abrirlo ♡</p>
+      </div>
+
+      <!-- Vista 2: Carta abierta -->
+      <article id="openView" class="letter-box hidden" aria-live="polite">
+        <h2 class="letter-header">Para alguien especial ♡</h2>
+        <hr class="divider" />
+
+        <div class="letter-photo-wrap">
+          <img
+            src="https://imgs.search.brave.com/qTgVTj09yEbqL7O7rN5kDVEoErNXaQ7BVi2jZ4AoAFg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzA4L2Y0//LzNhLzA4ZjQzYWFm/ZjY2ZTQxNzg4ODgw/YTY3OGExYjg0MjVk/LmpwZw"
+            alt="Imagen especial para acompañar el mensaje"
+            class="letter-photo"
+          />
+        </div>
+
+        <div class="letter-body">
+          <p>
+            Treparia cada uno de esos muros tan altos que has construido para protegerte, no para derribarlos a la fuerza, sino para demostrarte poco a poco que mis intenciones contigo son bonitas y sinceras. No quiero ser alguien que te haga daño ni darte motivos para volver a cerrar tu corazon. Quiero conocerte, entenderte, respetar tus tiempos y hacerte sentir que puedes estar tranquila conmigo.
+          </p>
+          <p>
+            Se que llevamos poco tiempo conociendonos, pero no se como explicarlo, siento que he conectado contigo de una manera muy bonita. Hay algo en ti que me hace querer seguir descubriendote, escuchar tus historias, conocer tus pequeños detalles y compartir muchos momentos contigo. Me gustaria que, con el tiempo, puedas descubrir en mi a alguien con quien te nazca ser tu misma, alguien que te escuche, te cuide y te recuerde que tambien existen personas que llegan a tu vida con buenas intenciones. ❤️
+          </p>
+        </div>
+
+        <hr class="divider" />
+        <p class="signature">Con mucho cariño ♡</p>
+      </article>
+
+      <button type="button" id="toggleBtn" class="action-btn">Abrir mi mensaje</button>
+    </section>
+
+    <footer class="footer-note">Hecho con cariño, especialmente para ti ♡</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
